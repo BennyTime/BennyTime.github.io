@@ -50,7 +50,7 @@ sidebar_position: 3
 
 - **Lumineth Sanctum** embraces the return as holy affirmation, but is forced to reform as the gods refuse to legitimize absolute clerical authority, weakening the Sanctum's theocratic control.
 - **Kaen no Kuni** receives the gods with ritual honor and restraint. Divine presence is respected, but interference in mortal affairs remains strictly forbidden by cultural law.
-- **Viridalis** reacts in two voices: Sylvari elders resist divine presence as disruptive to natural balance, while Therion populations welcome the gods as living stewards and protectors.
+- **Viridalis** reacts in two voices: Sylvari elders resist divine presence as disruptive to natural balance, while Therian populations welcome the gods as living stewards and protectors.
 - **Aerion** witnesses gods manifesting upon sky-islands and open air, inspiring renewed spiritual philosophy centered on vigilance rather than worship.
 - **Aquaris** records the first sustained underwater divine manifestation, strengthening Nerai faith and transforming sections of the Abyssal Palace into living sanctuaries.
 - **Umbra Court** reacts with caution and secrecy. While publicly respectful, Vanyr houses quietly fear divine scrutiny, and Erekar contracts grow more restrained under watchful eyes.

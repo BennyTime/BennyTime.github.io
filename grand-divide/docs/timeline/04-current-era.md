@@ -9,8 +9,8 @@ sidebar_position: 4
 ### The Daemon Intervention
 
 - In the early years of the era, scholars and priests independently confirm the existence of beings older than recorded history — the **Daemon**, primordial entities operating through rigid hierarchies, binding clauses, and absolute enforcement of bargains.
-- The Daemon intervene directly in mortal affairs for the first time, not through war, but through contractual reclamation. Ancient agreements, predating even the Shard War, are invoked and enforced without negotiation.
-- As a result, Erekar lose their innate ability to forge soul-binding and sin-bound contracts. The power is not destroyed — it is reclaimed by the Daemon as proprietary authority.
+- The Daemons intervene directly in mortal affairs for the first time, not through war, but through contractual reclamation. Ancient agreements, predating even the Shard War, are invoked and enforced without negotiation.
+- As a result, Erekar lose their innate ability to forge soul-binding and sin-bound contracts. The power is not destroyed — it is reclaimed by the Daemons as proprietary authority.
 
 ### Erekar Transformation
 
@@ -37,7 +37,7 @@ sidebar_position: 4
 
 ### Fragile Stability
 
-- By the end of the era, Vaeloran is more stable on the surface than it has been in centuries — yet beneath that stability lie unresolved powers: the Daemon's silent authority, the Plasari's unknown origins, and secrets buried in forbidden time.
+- By the end of the era, Vaeloran is more stable on the surface than it has been in centuries — yet beneath that stability lie unresolved powers: the Daemons' silent authority, the Plasari's unknown origins, and secrets buried in forbidden time.
 - The era closes with a shared understanding: peace now exists, but it is brittle, and the rules that preserve it are built on fear of what has already gone wrong.
 
 ## 1001 to 1100 – Current Years
@@ -45,7 +45,7 @@ sidebar_position: 4
 ### Growing Unrest
 
 - Umbral Court black-market operations surge; high-ranking merchants, scholars, and diplomats begin disappearing under mysterious circumstances, affecting multiple nations' politics and trade.
-- Gravahlren settlements near Frosthelm report entire hunting and mining parties vanishing, sparking concern among Frosthelm and nearby Therion traders.
+- Gravahlren settlements near Frosthelm report entire hunting and mining parties vanishing, sparking concern among Frosthelm and nearby Therian traders.
 - Mysterious phenomena disrupt Skyserpent migrations across Aerion and Aerion-adjacent trade routes, impacting aerial commerce with Aetherflux and Aquaris.
 
 ### Mysterious Occurrences
