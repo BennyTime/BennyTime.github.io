@@ -15,7 +15,7 @@ This perpetual twilight has shaped the land. Trees grow pale, wildlife adapts to
 
 ## Role in the World
 
-Umbral Court is Vaeloran's epicenter of secrecy, intrigue, and forbidden knowledge. The Vanyr and Erekar have made the Eternal Night their advantage. Scholars, spies, and adventurers alike seek the Court's expertise, whether to learn shadowcraft, broker clandestine agreements, or harness powers others fear.
+Umbral Court is Aelaria's epicenter of secrecy, intrigue, and forbidden knowledge. The Vanyr and Erekar have made the Eternal Night their advantage. Scholars, spies, and adventurers alike seek the Court's expertise, whether to learn shadowcraft, broker clandestine agreements, or harness powers others fear.
 
 The Court controls night-based trade routes invisible to the outside world, and its operatives navigate borders unseen. While other nations distrust the Court, none can ignore its influence: their spies are everywhere, and their knowledge of forbidden arts unmatched.
 
@@ -61,4 +61,4 @@ The heart of Umbramir holds the **Ebon Throne**, shrouded in a pillar of unbroke
 ## Key Organizations
 
 - **The Five Great Houses of Umbra**: The true power structure, controlling different aspects of shadow society
-- **Shadow Rift Exchange**: The largest black-market nexus in Vaeloran, operating from the depths of the Court
+- **Shadow Rift Exchange**: The largest black-market nexus in Aelaria, operating from the depths of the Court

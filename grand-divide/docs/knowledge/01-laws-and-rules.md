@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # Laws & Unspoken Rules
 
-The following laws and customs govern life across Vaeloran:
+The following laws and customs govern life across Aelaria:
 
 ## Universal Laws
 

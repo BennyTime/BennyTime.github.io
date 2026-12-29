@@ -18,7 +18,7 @@ The Verdant Circle wields absolute authority within the deep forest. They determ
 
 ## Harvestbound League
 
-An agricultural coordination body managing food production and exports across Vaeloran.
+An agricultural coordination body managing food production and exports across Aelaria.
 
 **League Steward:** Marcen Olivarre (Therian)
 

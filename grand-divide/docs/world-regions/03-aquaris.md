@@ -9,11 +9,11 @@ sidebar_position: 3
 
 ## Geographic Overview
 
-Aquaria rests along the southern coasts of Vaeloran, where jade-green cliffs descend into the endless Sapphire Expanse. The nation is divided between two realms: the surface harbors and river-cities that cling to the shores, and the vast submerged metropolises that shimmer beneath the waves. Coral towers and crystal domes form the undersea capital, linked by glowing canals and bioluminescent thoroughfares. The Water Shard rests within the Abyssal Palace — a sanctum of living glass beneath the deepest trench, its pulse said to guide the tides themselves.
+Aquaria rests along the southern coasts of Aelaria, where jade-green cliffs descend into the endless Sapphire Expanse. The nation is divided between two realms: the surface harbors and river-cities that cling to the shores, and the vast submerged metropolises that shimmer beneath the waves. Coral towers and crystal domes form the undersea capital, linked by glowing canals and bioluminescent thoroughfares. The Water Shard rests within the Abyssal Palace — a sanctum of living glass beneath the deepest trench, its pulse said to guide the tides themselves.
 
 ## Role in the World
 
-Aquaria stands as the spiritual heart of Vaeloran, the keeper of balance and flow. Its scholars and mystics serve as diplomats, healers, and navigators, their fleets guiding trade and exploration across the seas. The empire's deep archives preserve ancient songs and prophecies dating back before the Grand Divide, many of which foretell the return of the ocean's fury should the balance of the elements be broken again. Though peaceful by nature, Aquaria's mastery of the tides makes it a formidable power, its fleets capable of striking silently from the depths.
+Aquaria stands as the spiritual heart of Aelaria, the keeper of balance and flow. Its scholars and mystics serve as diplomats, healers, and navigators, their fleets guiding trade and exploration across the seas. The empire's deep archives preserve ancient songs and prophecies dating back before the Grand Divide, many of which foretell the return of the ocean's fury should the balance of the elements be broken again. Though peaceful by nature, Aquaria's mastery of the tides makes it a formidable power, its fleets capable of striking silently from the depths.
 
 ## Culture & Society
 

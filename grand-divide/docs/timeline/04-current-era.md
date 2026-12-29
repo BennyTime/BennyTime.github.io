@@ -17,7 +17,7 @@ sidebar_position: 4
 - Erekar society undergoes a profound transformation. Stripped of their defining leverage, many abandon mercenary hierarchies and shadow dominion, slowly integrating as a more conventional people with culture, family lines, and law.
 - While resentment simmers, widespread conflict does not erupt. Erekar violence declines, and their reputation shifts from existential threat to wary distrust.
 - The Umbral Court, having relied heavily on Erekar contract power, suffers a sharp decline in influence. Vanyr houses turn inward, focusing on political survival rather than expansion.
-- The Daemon establish indirect presence across Vaeloran through intermediaries, clauses embedded in ancient law, and whispers of "binding precedent." They do not rule — but their authority is undeniable.
+- The Daemon establish indirect presence across Aelaria through intermediaries, clauses embedded in ancient law, and whispers of "binding precedent." They do not rule — but their authority is undeniable.
 
 ### The Plasari Revelation
 
@@ -37,7 +37,7 @@ sidebar_position: 4
 
 ### Fragile Stability
 
-- By the end of the era, Vaeloran is more stable on the surface than it has been in centuries — yet beneath that stability lie unresolved powers: the Daemons' silent authority, the Plasari's unknown origins, and secrets buried in forbidden time.
+- By the end of the era, Aelaria is more stable on the surface than it has been in centuries — yet beneath that stability lie unresolved powers: the Daemons' silent authority, the Plasari's unknown origins, and secrets buried in forbidden time.
 - The era closes with a shared understanding: peace now exists, but it is brittle, and the rules that preserve it are built on fear of what has already gone wrong.
 
 ## 1001 to 1100 – Current Years
@@ -63,7 +63,7 @@ sidebar_position: 4
 ### The Adventurer's Response
 
 - Eldwyn Vale's Adventurer's Hub reports a surge of cross-continent expeditions, as growing uncertainty pushes people to seek protection, knowledge, or profit beyond their homelands.
-- Eldwyn Vale establishes cross-regional adventuring parties within the Adventurer's Hub, deliberately recruiting individuals from multiple nations and cultures to promote cooperation, understanding, and shared experience across Vaeloran. 
+- Eldwyn Vale establishes cross-regional adventuring parties within the Adventurer's Hub, deliberately recruiting individuals from multiple nations and cultures to promote cooperation, understanding, and shared experience across Aelaria. 
 - These parties serve as both diplomatic envoys and practical problem-solvers, becoming a subtle but influential force in maintaining fragile unity.
 
 ## Current Year: 1109

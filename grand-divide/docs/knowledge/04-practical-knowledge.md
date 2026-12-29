@@ -4,11 +4,11 @@ sidebar_position: 4
 
 # Practical Knowledge for Adventurers
 
-Essential information for those traveling across Vaeloran.
+Essential information for those traveling across Aelaria.
 
 ## Travel & Transportation
 
-- **Airships and Windwings are the fastest way** to cross Vaeloran's major nations, but tickets are expensive and often require permits for shard-adjacent regions.
+- **Airships and Windwings are the fastest way** to cross Aelaria's major nations, but tickets are expensive and often require permits for shard-adjacent regions.
 - Roads can be treacherous; bandit activity is common, especially on the left continent.
 - Tides, storms, and magical phenomena may make travel unpredictable near Aquaria, Aerion, and Thundarkar Range.
 - The Concordant Plains are neutral; travelers should respect local rules or face fines, imprisonment, or diplomatic complications.
@@ -44,7 +44,7 @@ Essential information for those traveling across Vaeloran.
 ## Adventurer Reputation & Guilds
 
 - **Joining local guilds** (mercenary, merchant, scholar, or magic-focused) can unlock contracts, resources, and safe passage.
-- Fame spreads quickly in Vaeloran. Actions may open opportunities or invite rival adventurers.
+- Fame spreads quickly in Aelaria. Actions may open opportunities or invite rival adventurers.
 - Mercenary guilds often operate under local or shard-based law. Ignoring regulations can result in expulsion or bounty.
 - The **Adventurers' Compact** in Eldwyn Vale provides licenses and dispute mediation. Most major cities recognize Compact seals, especially for bounties and dungeon claims.
 

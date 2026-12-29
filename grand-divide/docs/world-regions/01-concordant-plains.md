@@ -8,7 +8,7 @@ sidebar_position: 1
 
 ## Geographic Overview
 
-At the center of Vaeloran stretch the fertile Concordant Plains, reborn from the scarred battlefields of the Grand Divide. Rolling grasslands, clear rivers, and wind-carved ridges form a land without extremes — fitting for the heart of neutrality. The skies above are busy with airships and banners of every nation converging upon Eldwyn Vale, the shining city of peace.
+At the center of Aelaria stretch the fertile Concordant Plains, reborn from the scarred battlefields of the Grand Divide. Rolling grasslands, clear rivers, and wind-carved ridges form a land without extremes — fitting for the heart of neutrality. The skies above are busy with airships and banners of every nation converging upon Eldwyn Vale, the shining city of peace.
 
 ## Role in the World
 

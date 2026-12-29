@@ -9,7 +9,7 @@ sidebar_position: 6
 
 ## Geographic Overview
 
-The Viridalis Expanse stretches across sun-warmed plains, cork forests, olive groves, vineyard-dotted hills, and winding rivers reminiscent of the rural Mediterranean. The outer lands are open, golden, and pastoral — home to quiet Therion villages and farmlands that supply much of Vaeloran's grain and produce.
+The Viridalis Expanse stretches across sun-warmed plains, cork forests, olive groves, vineyard-dotted hills, and winding rivers reminiscent of the rural Mediterranean. The outer lands are open, golden, and pastoral — home to quiet Therion villages and farmlands that supply much of Aelaria's grain and produce.
 
 But at the center lies an entirely different world.
 
@@ -19,11 +19,11 @@ The two realms coexist in balance yet remain distinct: the humble rural frontier
 
 ## Role in the World
 
-The Expanse is Vaeloran's agricultural heart, its fertile climate nourishing fields, orchards, and medicinal groves. The outer lands welcome trade, travelers, and scholars of herbal medicine.
+The Expanse is Aelaria's agricultural heart, its fertile climate nourishing fields, orchards, and medicinal groves. The outer lands welcome trade, travelers, and scholars of herbal medicine.
 
-The inner woods, however, are among the most protected places on the continent. The power of the Nature Shard makes the Verdant Sanctum a wellspring of living magic — influencing seasons, wildlife, and the vitality of soil across Vaeloran. Druids, spiritualists, and elemental scholars regard it as the closest thing to a living miracle.
+The inner woods, however, are among the most protected places on the continent. The power of the Nature Shard makes the Verdant Sanctum a wellspring of living magic — influencing seasons, wildlife, and the vitality of soil across Aelaria. Druids, spiritualists, and elemental scholars regard it as the closest thing to a living miracle.
 
-The Expanse is often seen as Vaeloran's pulse: steady, grounding, and life-giving, yet capable of overwhelming force when its balance is threatened.
+The Expanse is often seen as Aelaria's pulse: steady, grounding, and life-giving, yet capable of overwhelming force when its balance is threatened.
 
 ## Culture & Society
 

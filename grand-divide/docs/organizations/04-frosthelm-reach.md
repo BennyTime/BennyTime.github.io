@@ -22,7 +22,7 @@ Hunter lodges specializing in dangerous beasts, spirits, and extreme environment
 
 **Packmaster:** Rurik Snjófang (Gravahlren)
 
-The White Fang Lodges train the finest hunters and trackers in Vaeloran. Their expertise in surviving—and hunting—the frozen wastes makes them invaluable to expeditions into Frosthelm's deadliest regions.
+The White Fang Lodges train the finest hunters and trackers in Aelaria. Their expertise in surviving—and hunting—the frozen wastes makes them invaluable to expeditions into Frosthelm's deadliest regions.
 
 ---
 

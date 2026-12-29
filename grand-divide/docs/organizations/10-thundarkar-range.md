@@ -8,7 +8,7 @@ The mountain kingdom of master architects, stone-wrights, and oath-keepers.
 
 ## Stonewright Conclave
 
-Master architects responsible for Vaeloran's most enduring structures.
+Master architects responsible for Aelaria's most enduring structures.
 
 **Conclave Voice:** Bromdir Steinruf (Durakken)
 
@@ -22,7 +22,7 @@ Explorers of ancient ruins, caverns, and buried megastructures. Recover lost sto
 
 **Union Foreman:** Kelda Riftbreaker (Gravahlren)
 
-The Delvers venture into Vaeloran's deepest places, uncovering pre-Shard War ruins and lost technologies. Their discoveries often reshape understanding of ancient history—and occasionally unleash dangers best left buried.
+The Delvers venture into Aelaria's deepest places, uncovering pre-Shard War ruins and lost technologies. Their discoveries often reshape understanding of ancient history—and occasionally unleash dangers best left buried.
 
 ---
 

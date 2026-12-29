@@ -13,7 +13,7 @@ Aetherflux sprawls across a vast, storm-wracked plateau where lightning storms d
 
 ## Role in the World
 
-The Dominion stands as Vaeloran's crucible of innovation and discovery. It is where artifice, alchemy, and arcane science meet — the frontier of both knowledge and danger. While other nations fear the power of the Shards, Aetherflux seeks to master them. They supply most of the continent's advanced constructs, aethertech weapons, and enchanted tools. Their engineers and scholars travel widely, often seen as both saviors and meddlers.
+The Dominion stands as Aelaria's crucible of innovation and discovery. It is where artifice, alchemy, and arcane science meet — the frontier of both knowledge and danger. While other nations fear the power of the Shards, Aetherflux seeks to master them. They supply most of the continent's advanced constructs, aethertech weapons, and enchanted tools. Their engineers and scholars travel widely, often seen as both saviors and meddlers.
 
 ## Culture & Society
 
@@ -23,7 +23,7 @@ Society is meritocratic, governed by a council of guilds and scholars rather tha
 
 ## Important Landmarks
 
-- **Aetherflux Academy**: The greatest university in Vaeloran, devoted to the unification of magic and science.
+- **Aetherflux Academy**: The greatest university in Aelaria, devoted to the unification of magic and science.
 - **Stormspire Core**: A titanic aetheric tower channeling lightning from the Shard; visible from across the Dominion.
 - **Machinal District**: The industrial heart, filled with foundries, steam engines, and automaton workshops.
 - **The Vault of Sparks**: A subterranean research facility sealed since the War of Shards — said to hold failed experiments.

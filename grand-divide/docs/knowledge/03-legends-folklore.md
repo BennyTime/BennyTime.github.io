@@ -4,7 +4,7 @@ sidebar_position: 3
 
 # Legends & Folklore
 
-Tales, rumors, and legends whispered across Vaeloran:
+Tales, rumors, and legends whispered across Aelaria:
 
 ## Regional Legends
 

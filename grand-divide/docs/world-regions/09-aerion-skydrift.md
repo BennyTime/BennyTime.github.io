@@ -19,11 +19,11 @@ Travel between islands is done by Windwings, Skyserpents, or gliders carried by 
 
 ## Role in the World
 
-Aerion is Vaeloran's airborne guardian, soaring far above the conflicts of the surface world. Its riders patrol trade routes and skies alike, ensuring safe passage for airships that cross nations. While politically aloof, Aerion commands enormous respect — their intervention in times of crisis is swift and decisive.
+Aerion is Aelaria's airborne guardian, soaring far above the conflicts of the surface world. Its riders patrol trade routes and skies alike, ensuring safe passage for airships that cross nations. While politically aloof, Aerion commands enormous respect — their intervention in times of crisis is swift and decisive.
 
 The desert below forms a natural barrier. Only sacred descent paths allow access to the ground, and even then, only trained Aerion riders or desert-adapted nomads traverse the shifting sands safely. This isolation has kept Aerion's culture pristine and its people protected.
 
-For pilgrims and scholars, Aerion is a place of ascension — literally and spiritually. Many journey here seeking wisdom, clarity, or communion with the Sky Mother. Windspire Academy draws aeromancers from across Vaeloran who hope to master the art of wind.
+For pilgrims and scholars, Aerion is a place of ascension — literally and spiritually. Many journey here seeking wisdom, clarity, or communion with the Sky Mother. Windspire Academy draws aeromancers from across Aelaria who hope to master the art of wind.
 
 ## Culture & Society
 

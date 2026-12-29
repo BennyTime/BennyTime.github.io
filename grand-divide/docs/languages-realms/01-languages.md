@@ -2,9 +2,9 @@
 sidebar_position: 1
 ---
 
-# Languages of Vaeloran
+# Languages of Aelaria
 
-The diverse peoples of Vaeloran speak many tongues, each reflecting the culture and history of their race.
+The diverse peoples of Aelaria speak many tongues, each reflecting the culture and history of their race.
 
 ## Common Languages
 

@@ -4,7 +4,7 @@ sidebar_position: 2
 
 # Aetherflux Dominion
 
-The technological and arcane powerhouse of Vaeloran, governed by guild councils and innovation.
+The technological and arcane powerhouse of Aelaria, governed by guild councils and innovation.
 
 ## Dynamo Consortium
 

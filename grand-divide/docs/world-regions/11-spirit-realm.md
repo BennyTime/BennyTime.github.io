@@ -8,7 +8,7 @@ sidebar_position: 11
 
 ## Geographic Overview
 
-The Spirit Realm is a dimension layered atop Vaeloran like a translucent veil — neither distant nor reachable by ordinary means. Its landscapes defy physical law: rivers flowing upward into glowing basins, mountains dissolving into petals, and starlit fields blooming with emotion-sensitive flora. Every surface hums with gentle spiritual resonance. 
+The Spirit Realm is a dimension layered atop Aelaria like a translucent veil — neither distant nor reachable by ordinary means. Its landscapes defy physical law: rivers flowing upward into glowing basins, mountains dissolving into petals, and starlit fields blooming with emotion-sensitive flora. Every surface hums with gentle spiritual resonance. 
 
 But its most defining feature lies deeper: **This is where all souls go when their mortal journey ends.**
 
@@ -18,7 +18,7 @@ Only the Aelvar can traverse the realm freely, their own essence naturally attun
 
 ## Role in the World
 
-The Spirit Realm is Vaeloran's spiritual engine — the silent mechanism through which life, death, and rebirth are maintained. The Aelvar do not rule it so much as shepherd its balance.
+The Spirit Realm is Aelaria's spiritual engine — the silent mechanism through which life, death, and rebirth are maintained. The Aelvar do not rule it so much as shepherd its balance.
 
 Here, souls:
 - Release their burdens
@@ -47,14 +47,14 @@ Aelvar are peaceful, but not helpless. Their warriors — the **Soulbound Sentin
 | Type | Percentage | Notes |
 |------|------------|-------|
 | Aelvar | 5% | Native soul-tuned race; custodians of the spirit-flow |
-| Souls | 95% | Spirits of all who have died across Vaeloran — wandering echoes, resting memories, reincarnating essences, and ascended guardians |
+| Souls | 95% | Spirits of all who have died across Aelaria — wandering echoes, resting memories, reincarnating essences, and ascended guardians |
 
 ## The Sundering
 
 During the Shard War, the Spirit Realm experienced a catastrophic overflow known as **The Sundering**. Too many souls died too quickly, and the natural cycle of death and rebirth couldn't process them all. Many souls became trapped, unable to pass on.
 
 This event created:
-- Ghostly manifestations across Vaeloran
+- Ghostly manifestations across Aelaria
 - Lingering echoes of unresolved deaths
 - Irregular soul currents that persist even today
 

@@ -35,7 +35,7 @@ sidebar_position: 3
 
 ### The Return
 
-- The gods return to Vaeloran in physical, restrained forms, shaped by mortal perception and the limitations of their long absence. Though diminished, their presence is unmistakably divine.
+- The gods return to Aelaria in physical, restrained forms, shaped by mortal perception and the limitations of their long absence. Though diminished, their presence is unmistakably divine.
 - Initial panic spreads across the world as faith becomes reality. Crowds flee, pray, riot, or gather in awe, unsure whether gods walking the land herald salvation or judgment.
 - The fear does not last. The gods act openly and benevolently—healing wounded lands, calming lingering Shard instabilities, restoring ruined sanctuaries, and aiding mortals without demanding obedience.
 - As trust grows, reverence replaces panic. Worship becomes personal again, not institutional or imposed. Faith is rekindled rather than enforced.
@@ -43,7 +43,7 @@ sidebar_position: 3
 ### Brannok's Role
 
 - Brannok, already bound to the mortal world, becomes the first point of contact between gods and mortals—not as a ruler or enforcer, but as a guide to the changed world.
-- Brannok explains to the returning gods that Vaeloran has learned to govern itself, that peace now exists through cooperation rather than divine mandate. The gods accept this reality, adjusting their roles accordingly.
+- Brannok explains to the returning gods that Aelaria has learned to govern itself, that peace now exists through cooperation rather than divine mandate. The gods accept this reality, adjusting their roles accordingly.
 - Concordant Plains become the primary meeting ground between gods and mortals. Rather than ruling from it, the gods treat it as sacred neutral soil, reinforcing its role as the world's center of peace.
 
 ### National Reactions
@@ -60,11 +60,11 @@ sidebar_position: 3
 
 ### Spiritual Restoration
 
-- The Spirit Realm stabilizes with the return of the Goddess of Finality, who resumes guiding lost souls and sealing lingering echoes of the Sundering. Ghostly manifestations decrease across Vaeloran.
+- The Spirit Realm stabilizes with the return of the Goddess of Finality, who resumes guiding lost souls and sealing lingering echoes of the Sundering. Ghostly manifestations decrease across Aelaria.
 - Brannok's role evolves into that of a bridge between eras, reminding gods of mortal resilience and mortals of divine compassion without supremacy.
 - Public perception of Brannok shifts fully—from a god who stayed behind, to the symbol of continuity between divine absence and return.
 
 ### New Understanding
 
 - By the end of the age, gods are no longer distant myths nor absolute rulers. They are present, limited, compassionate forces—part of the world, not above it.
-- The era closes with a shared understanding: Vaeloran belongs to mortals, but it is not abandoned by the divine.
+- The era closes with a shared understanding: Aelaria belongs to mortals, but it is not abandoned by the divine.

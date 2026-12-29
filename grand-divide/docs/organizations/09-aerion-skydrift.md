@@ -12,7 +12,7 @@ The governing council of Aerion's floating islands, responsible for airspace neu
 
 **High Windcaller:** Aera Sahir (Dravari)
 
-The Concord maintains Aerion's status as neutral airspace, mediating disputes over sky-routes and ensuring safe passage for all nations' airships. Their authority in aerial matters is recognized across Vaeloran.
+The Concord maintains Aerion's status as neutral airspace, mediating disputes over sky-routes and ensuring safe passage for all nations' airships. Their authority in aerial matters is recognized across Aelaria.
 
 ---
 
@@ -22,14 +22,14 @@ Elite aerial patrols escorting airships and hunting sky-beasts.
 
 **Wing Captain:** Thalos Zephyrin (Dravari)
 
-The Riders protect trade routes from sky-beasts, pirates, and atmospheric phenomena. Mounted on flying creatures or piloting wind-powered craft, they are the finest aerial combatants in Vaeloran.
+The Riders protect trade routes from sky-beasts, pirates, and atmospheric phenomena. Mounted on flying creatures or piloting wind-powered craft, they are the finest aerial combatants in Aelaria.
 
 ---
 
 ## Windspire Academy Orders
 
-Schools dedicated to aeromancy, sky combat, and bonded mount training. Graduates are highly sought after across Vaeloran.
+Schools dedicated to aeromancy, sky combat, and bonded mount training. Graduates are highly sought after across Aelaria.
 
 **Grand Instructor:** Vaelis Aerun (Dravari)
 
-The Academy trains mages, riders, and navigators in the arts of aerial mastery. Its graduates serve as airship pilots, weather-callers, and sky-cavalry across multiple nations, making the Academy one of Vaeloran's most influential institutions.
+The Academy trains mages, riders, and navigators in the arts of aerial mastery. Its graduates serve as airship pilots, weather-callers, and sky-cavalry across multiple nations, making the Academy one of Aelaria's most influential institutions.

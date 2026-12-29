@@ -8,11 +8,11 @@ The martial empire of fire and honor, where warrior clans uphold ancient codes.
 
 ## Ember Clans
 
-A coalition of Korveth-led warrior clans bound by honor codes and fire rites. They supply elite soldiers, generals, and military advisors across Vaeloran. Breaking an Ember oath carries lifelong consequences.
+A coalition of Korveth-led warrior clans bound by honor codes and fire rites. They supply elite soldiers, generals, and military advisors across Aelaria. Breaking an Ember oath carries lifelong consequences.
 
 **High Clanlord:** Katsuro Enjin (Korveth)
 
-The Ember Clans represent the pinnacle of martial tradition in Vaeloran. Their warriors are sought after as mercenaries, bodyguards, and military commanders. An Ember oath is considered unbreakable—violating one results in permanent exile and dishonor.
+The Ember Clans represent the pinnacle of martial tradition in Aelaria. Their warriors are sought after as mercenaries, bodyguards, and military commanders. An Ember oath is considered unbreakable—violating one results in permanent exile and dishonor.
 
 ---
 
@@ -22,7 +22,7 @@ Master smiths responsible for forging shard-adjacent weapons and armor. Weapons 
 
 **Forge Master:** Emira Ashkar (Dravari)
 
-The Artisans create some of the finest weapons in Vaeloran, including firearms and blades enhanced through proximity to the Fire Shard. Each weapon bears its maker's mark, binding the smith's honor to the quality of their work.
+The Artisans create some of the finest weapons in Aelaria, including firearms and blades enhanced through proximity to the Fire Shard. Each weapon bears its maker's mark, binding the smith's honor to the quality of their work.
 
 ---
 

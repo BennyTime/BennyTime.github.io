@@ -32,4 +32,4 @@ Keepers of ancient songs, records, and prophecies dating back to the end of the 
 
 **High Archivist:** Thesryn Haizhen (Nerai)
 
-The Archivists maintain oral traditions and written records predating the Shard War's conclusion. What they know about the world's lost history remains one of Vaeloran's greatest mysteries.
+The Archivists maintain oral traditions and written records predating the Shard War's conclusion. What they know about the world's lost history remains one of Aelaria's greatest mysteries.

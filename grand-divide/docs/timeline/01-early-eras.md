@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # The Last Years
 
-A comprehensive timeline of Vaeloran's history from the end of the Age of the Shard War to the present day.
+A comprehensive timeline of Aelaria's history from the end of the Age of the Shard War to the present day.
 
 ## -150 to 0 – End of the Shard War
 
@@ -45,8 +45,8 @@ A comprehensive timeline of Vaeloran's history from the end of the Age of the Sh
 
 - With the shards no longer surging uncontrollably, nations turn from survival to genuine progress. Trade routes multiply, and old grudges begin to soften.
 - Durakken master-builders embark on continent-spanning projects throughout the Thundarkar Range—bridges that span impossible chasms, keeps carved from living stone, and foundations designed to resist even shard energy.
-- Aetherflux opens the Aetherflux Academy, declaring it a bastion of free knowledge accessible to all nations. Scholars from across Vaeloran flock to its halls.
-- The Shadow Rift Exchange quietly grows into Vaeloran's largest black-market hub—morally questionable, but undeniably essential.
+- Aetherflux opens the Aetherflux Academy, declaring it a bastion of free knowledge accessible to all nations. Scholars from across Aelaria flock to its halls.
+- The Shadow Rift Exchange quietly grows into Aelaria's largest black-market hub—morally questionable, but undeniably essential.
 - Aerion and Aetherflux establish the first stable aerial trade routes. Flying ships revolutionize commerce, connecting distant lands.
 - Brannok's festivals spread across the continent, becoming cultural touchstones that soften old animosities through shared traditions.
 - Aquaris completes fortified trade routes into Viridalis, enabling sustained naval commerce.

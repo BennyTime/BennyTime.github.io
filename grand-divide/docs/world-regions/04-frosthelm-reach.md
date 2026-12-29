@@ -13,7 +13,7 @@ Frosthelm stretches across snow-laden mountains, frozen tundras, dense taiga for
 
 ## Role in the World
 
-Frosthelm is Vaeloran's bastion of endurance and fortitude. Its people are unmatched in navigating snow, ice, and forested terrain, excelling in survival, hunting, and defense. While outsiders may see them as austere or stoic, Frosthelm's warriors and tacticians are essential allies in times of war, and their wisdom is often sought for navigating harsh climates.
+Frosthelm is Aelaria's bastion of endurance and fortitude. Its people are unmatched in navigating snow, ice, and forested terrain, excelling in survival, hunting, and defense. While outsiders may see them as austere or stoic, Frosthelm's warriors and tacticians are essential allies in times of war, and their wisdom is often sought for navigating harsh climates.
 
 ## Culture and Society
 

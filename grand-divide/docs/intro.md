@@ -4,11 +4,11 @@ sidebar_position: 1
 
 # The Grand Divide
 
-Welcome to **The Grand Divide**, a D&D adventure set in the rich and diverse world of Vaeloran.
+Welcome to **The Grand Divide**, a D&D adventure set in the rich and diverse world of Aelaria.
 
 ## About This World
 
-The world of Vaeloran is a realm shaped by powerful Elemental Shards, ancient conflicts, and the resilience of its many peoples. From the floating islands of Aerion Skydrift to the depths of Aquaris, from the eternal darkness of the Umbra Court to the radiant splendor of Lumineth Sanctum, each nation bears the marks of history and the influence of elemental forces.
+The world of Aelaria is a realm shaped by powerful Elemental Shards, ancient conflicts, and the resilience of its many peoples. From the floating islands of Aerion Skydrift to the depths of Aquaris, from the eternal darkness of the Umbra Court to the radiant splendor of Lumineth Sanctum, each nation bears the marks of history and the influence of elemental forces.
 
 ## Current Year: 1109
 
@@ -16,11 +16,11 @@ The current era is one of fragile peace, renewed divine presence, and mounting t
 
 ## What You'll Find Here
 
-This documentation contains everything you need to explore Vaeloran:
+This documentation contains everything you need to explore Aelaria:
 
 - **Timeline**: A comprehensive history from the end of the Shard War to the present day
 - **World Regions**: Detailed descriptions of every major nation and territory
-- **Races**: Fifteen unique homebrew races native to Vaeloran
+- **Races**: Fifteen unique homebrew races native to Aelaria
 - **Gods & Religion**: The pantheon of creators and divinities
 - **Organizations**: Guilds, councils, and factions that shape the world
 - **Knowledge**: Laws, legends, and practical information for adventurers
@@ -29,7 +29,7 @@ This documentation contains everything you need to explore Vaeloran:
 
 ## The Elemental Shards
 
-At the heart of Vaeloran's power and conflict lie the Elemental Shards:
+At the heart of Aelaria's power and conflict lie the Elemental Shards:
 
 - **Lightning Shard** - Aetherflux Dominion
 - **Water Shard** - Aquaris, the Rideborn Empire
@@ -45,6 +45,6 @@ Each Shard has shaped its homeland, granting unique powers and challenges to tho
 
 ## Begin Your Journey
 
-Use the sidebar to navigate through this compendium. Whether you're a player seeking to understand your character's homeland, a dungeon master building adventures, or simply exploring the lore of Vaeloran, all the knowledge you need awaits.
+Use the sidebar to navigate through this compendium. Whether you're a player seeking to understand your character's homeland, a dungeon master building adventures, or simply exploring the lore of Aelaria, all the knowledge you need awaits.
 
 *The world turns. The Shards pulse. Your story begins.*

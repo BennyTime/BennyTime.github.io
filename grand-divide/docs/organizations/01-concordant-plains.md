@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # Concordant Plains
 
-The neutral diplomatic hub of Vaeloran, where representatives from all nations convene.
+The neutral diplomatic hub of Aelaria, where representatives from all nations convene.
 
 ## Hall of Accord Council
 
@@ -34,7 +34,7 @@ An organization that regulates adventuring through licenses, contracts, and disp
 
 **Recognition:** International
 
-The Compact standardizes adventuring practices across Vaeloran, providing legal protection, contract enforcement, and dispute resolution. Adventurers with Compact licenses gain access to official bounties, dungeon rights, and international recognition.
+The Compact standardizes adventuring practices across Aelaria, providing legal protection, contract enforcement, and dispute resolution. Adventurers with Compact licenses gain access to official bounties, dungeon rights, and international recognition.
 
 ---
 

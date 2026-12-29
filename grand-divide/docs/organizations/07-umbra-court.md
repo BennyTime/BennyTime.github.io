@@ -14,7 +14,7 @@ The true power of the Umbra Court lies in its noble houses, each controlling a d
 **Specialty:** Illusions and shadow communication  
 **Matron:** Velisse Noctavera (Vanyr)
 
-Masters of deception and covert messaging, House Noctavera controls the Court's intelligence networks and diplomatic illusions. Their agents move unseen through Vaeloran's courts, gathering secrets and spreading carefully crafted misinformation.
+Masters of deception and covert messaging, House Noctavera controls the Court's intelligence networks and diplomatic illusions. Their agents move unseen through Aelaria's courts, gathering secrets and spreading carefully crafted misinformation.
 
 ### House Draegoth
 **Specialty:** Warfare and enforcement  

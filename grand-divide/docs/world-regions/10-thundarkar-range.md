@@ -17,7 +17,7 @@ Tremors echo constantly beneath the stone, not violent but rhythmic — the stea
 
 ## Role in the World
 
-Thundarkar is the architectural and structural backbone of Vaeloran. The continent's greatest fortresses, aqueducts, keeps, bridges, shrines, and monuments were designed by Durakken stonewrights and carved from Thundarkari stone. Their constructions are so precise and enduring that other nations often believe them to be magical in nature.
+Thundarkar is the architectural and structural backbone of Aelaria. The continent's greatest fortresses, aqueducts, keeps, bridges, shrines, and monuments were designed by Durakken stonewrights and carved from Thundarkari stone. Their constructions are so precise and enduring that other nations often believe them to be magical in nature.
 
 The Range exports unbreakable stone, gravity-defying constructs, rune-engineered frameworks, and earth-attuned artisans capable of shaping entire landscapes. Where others see rock, the Durakken see potential.
 
@@ -65,6 +65,6 @@ At the center of all things rests the **Grand Litharium**, a vast circular hall 
 
 ## Key Organizations
 
-- **Stonewright Conclave**: Master architects responsible for Vaeloran's most enduring structures. Conclave Voice: Bromdir Steinruf (Durakken)
+- **Stonewright Conclave**: Master architects responsible for Aelaria's most enduring structures. Conclave Voice: Bromdir Steinruf (Durakken)
 - **Deep Delvers Union**: Explorers of ancient ruins, caverns, and buried megastructures. Union Foreman: Kelda Riftbreaker (Gravalhren)
 - **Litharium Oathbound**: Spiritual and legal keepers of stone-carved oaths. Oathwarden: Thrain Felsberg (Durakken)

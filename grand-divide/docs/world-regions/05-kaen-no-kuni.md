@@ -13,7 +13,7 @@ Ignareth stretches across volcanic highlands, dense bamboo forests, and terraced
 
 ## Role in the World
 
-Ignareth is the continent's martial heart, home to strict codes of honor, guilds of artisans, and disciplined armies. The Korveth dominate governance, enforcing law and tradition, while the Dravari (especially fire-adapted clans) serve as warriors, guardians, and emissaries. Its position atop the Fire Shard makes it a source of magical power and conflict, often supplying elite soldiers or mercenaries across Vaeloran.
+Ignareth is the continent's martial heart, home to strict codes of honor, guilds of artisans, and disciplined armies. The Korveth dominate governance, enforcing law and tradition, while the Dravari (especially fire-adapted clans) serve as warriors, guardians, and emissaries. Its position atop the Fire Shard makes it a source of magical power and conflict, often supplying elite soldiers or mercenaries across Aelaria.
 
 ## Culture & Society
 

@@ -4,7 +4,7 @@ sidebar_position: 2
 
 # Widely Known Facts
 
-Facts that most educated people across Vaeloran would know:
+Facts that most educated people across Aelaria would know:
 
 ## About the World
 
@@ -21,7 +21,7 @@ Facts that most educated people across Vaeloran would know:
 
 ## About the Daemon
 
-- **The Daemon are not evil.** They are a corporation that live in their own realm that offer contracts to the people of Vaeloran.
+- **The Daemon are not evil.** They are a corporation that live in their own realm that offer contracts to the people of Aelaria.
 - These contracts aren't focused on magical power (unless you are a warlock), mostly being tied to knowledge.
 - Contracts made by the Supervisors and the CEO are different and carry greater weight.
 - The Daemon reclaimed contract-making power from the Erekar in recent history, fundamentally changing Erekar society.
