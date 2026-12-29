@@ -1,29 +1,55 @@
 session-notes:
   label: Session Notes
   permalink: /session-notes
-  description: Session recaps and summaries
+  description: Session recaps and summaries with links
 
-combat:
-  label: Combat
-  permalink: /combat
-  description: Sessions with major battles
+playable-characters:
+  label: Playable Characters
+  permalink: /playable-characters
+  description: Playable character profiles and development notes
 
-roleplay:
-  label: Roleplay
-  permalink: /roleplay
-  description: Sessions heavy on character development and roleplay
+npcs:
+  label: NPCs
+  permalink: /npcs
+  description: Non-playable character profiles and development notes
 
-exploration:
-  label: Exploration
-  permalink: /exploration
-  description: Discovery and exploration sessions
+oneshots:
+  label: Oneshots
+  permalink: /oneshots
+  description: One-time sessions and special events
 
-major-plot:
-  label: Major Plot
-  permalink: /major-plot
-  description: Sessions advancing major storylines
+campaign-update:
+  label: Campaign Update
+  permalink: /campaign-update
+  description: Ongoing campaign events and updates for players
 
-template:
-  label: Template
-  permalink: /template
-  description: Templates for session notes
+major-events:
+  label: Major Events
+  permalink: /major-events
+  description: Significant plot developments and turning points
+
+quest-updates:
+  label: Quest Updates
+  permalink: /quest-updates
+  description: Progress and status of active quests
+
+location-updates:
+  label: Location Updates
+  permalink: /location-updates
+  description: Changes to locations, new discoveries, and map updates
+
+battle-recap:
+  label: Battle Recap
+  permalink: /battle-recap
+  description: Combat summaries and outcomes
+
+loot-report:
+  label: Loot Report
+  permalink: /loot-report
+  description: Item pickups, distribution, and treasure found
+
+player-actions:
+  label: Player Actions
+  permalink: /player-actions
+  description: Notable player decisions and roleplay highlights
+
