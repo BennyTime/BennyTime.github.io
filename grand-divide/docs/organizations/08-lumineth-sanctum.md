@@ -4,7 +4,7 @@ sidebar_position: 8
 
 # Lumineth Sanctum
 
-The theocratic nation where divine law, religious authority, and temporal power are unified.
+The theocratic nation where divine law and religious authority are unified.
 
 ## Church of the Eternal Radiance
 

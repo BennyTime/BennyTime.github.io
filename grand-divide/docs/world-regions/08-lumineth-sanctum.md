@@ -17,6 +17,8 @@ The Shard's cathedral-city sits at the highest point of the plateau, its brillia
 
 The Sanctum is Aelaria's foremost religious power — a theocracy that claims divine stewardship over truth, purity, and righteous order. It houses the **Church of the Eternal Radiance**, whose high clergy wield political influence rivaling any kingdom.
 
+The Sanctum rejects the worship of the Twelve Divinities and stands in direct opposition to the **Church of the Twelve Gods**. Instead, it follows the teachings of the Eternal Radiance, regarding its faith as the rightful spiritual authority.
+
 While many trust in its guidance, others whisper about its rigid doctrine, zealous inquisitors, and ambitions to "illuminate" all realms. Luxmetal artifacts and radiant warriors make it one of the most respected — and feared — nations on the continent.
 
 ## Culture & Society
