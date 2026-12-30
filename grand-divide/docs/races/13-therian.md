@@ -2,13 +2,13 @@
 sidebar_position: 13
 ---
 
-# Therian
+# Therain
 
-Therians possess the blended features of humanoids and beasts, ranging widely in appearance depending on lineage. Some resemble furred or feathered humanoids, while others retain more pronounced animal traits such as muzzles, tails, claws, or digitigrade legs.
+Therains possess the blended features of humanoids and beasts, ranging widely in appearance depending on lineage. Some resemble furred or feathered humanoids, while others retain more pronounced animal traits such as muzzles, tails, claws, or digitigrade legs.
 
 ## Society & Culture
 
-Their cultures vary dramatically between clans and regions, often shaped by instinctive traditions, pack structures, and environmental adaptation. Many Therian societies value kinship, territory, and practical survival skills. Their diversity makes generalizations unreliable.
+Their cultures vary dramatically between clans and regions, often shaped by instinctive traditions, pack structures, and environmental adaptation. Many Therain societies value kinship, territory, and practical survival skills. Their diversity makes generalizations unreliable.
 
 ## Racial Traits
 
@@ -27,9 +27,9 @@ When creating your character, you may choose one of the following frames:
 - **Massive Frame** – Your walking speed is reduced by 5. You have advantage on saving throws made to resist being knocked prone or pushed. You count as one size larger for carrying capacity and resisting forced movement.
 
 ### Adaptive Physiology
-Rather than fixed racial abilities, Therians customize their physical and instinctual traits. When you create your character, choose 4 additional passive traits from the Therian Trait List. Once chosen, these traits cannot be changed. You cannot select the same trait more than once. All Therian traits are passive features and require no actions.
+Rather than fixed racial abilities, Therains customize their physical and instinctual traits. When you create your character, choose 4 additional passive traits from the Therain Trait List. Once chosen, these traits cannot be changed. You cannot select the same trait more than once. All Therain traits are passive features and require no actions.
 
-## Therian Trait List
+## Therain Trait List
 
 | Name | Description |
 |------|-------------|

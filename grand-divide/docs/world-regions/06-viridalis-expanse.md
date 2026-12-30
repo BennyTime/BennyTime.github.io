@@ -76,5 +76,5 @@ This heart-forest is silent, sacred, and alive — the spiritual core of the Syl
 ## Key Organizations
 
 - **Verdant Circle**: Druidic guardians of the inner forest and the Nature Shard. Circle Voice: Elder Thalyss Gwreiddyn (Sylvari)
-- **Harvestbound League**: An agricultural coordination body managing food production and exports. League Steward: Marcen Olivarre (Therian)
+- **Harvestbound League**: An agricultural coordination body managing food production and exports. League Steward: Marcen Olivarre (Therain)
 - **Whispering Wardens**: Forest rangers maintaining the boundary between the outer plains and the inner sanctum. Lead Warden: Ssaelwyn Ssaelwyn (Sylvari)

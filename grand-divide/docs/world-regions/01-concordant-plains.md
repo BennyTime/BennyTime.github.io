@@ -35,5 +35,5 @@ A marvel of diplomacy and design, Eldwyn Vale stands where armies once clashed â
 
 - **Hall of Accord Council**: A permanent diplomatic assembly where every recognized nation holds a seat. Speaker: Eldren Maelorin (Hyran)
 - **Wardens of Concord**: Neutral peacekeepers tasked with enforcing the Treaty of Unity within the Concordant Plains. High Warden: Ser Caldeir Vaelis (Aelvar)
-- **Adventurers' Compact**: An organization that regulates adventuring through licenses, contracts, and dispute mediation. Compact Marshal: Ressa Thornpaw (Therian)
+- **Adventurers' Compact**: An organization that regulates adventuring through licenses, contracts, and dispute mediation. Compact Marshal: Ressa Thornpaw (Therain)
 - **Scholar's Promenade Circles**: Loose associations of scholars, arcanists, philosophers, and inventors. First Convener: Professor Ilwen Sa'ar (Plasari)

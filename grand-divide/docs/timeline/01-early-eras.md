@@ -27,7 +27,7 @@ A comprehensive timeline of Aelaria's history from the end of the Age of the Sha
 
 - The Shard War has ended, but old hatreds linger. Nations eye each other warily, uncertain whether peace will last.
 - To ease tensions, Eldwyn Vale creates the **Adventurer's Hub** (where common folk can work together) and the **Hall of Accord** (where leaders can meet on neutral ground). Against all odds, it works.
-- Scattered Therian villages in Viridalis consolidate under regional lords, forming the foundation of structured governance.
+- Scattered Therain villages in Viridalis consolidate under regional lords, forming the foundation of structured governance.
 - Kaen no Kuni's martial academies are rebuilt. Combat doctrine shifts from conquest to discipline—a deliberate choice to never repeat the mistakes of the past.
 - The first Luxmetal artifacts are forged in Lumineth Sanctum by Forge Priests, marking the beginning of sanctified material craft.
 

@@ -22,7 +22,7 @@ The diverse peoples of Aelaria speak many tongues, each reflecting the culture a
 | Nerain | Chinese | Nerai |
 | Plasaric | Sign Language | Plasari |
 | Sylvanic | Welsh | Sylvari |
-| Theronian | Portuguese Alentejano | Therian |
+| Theronian | Portuguese Alentejano | Therain |
 | Vael | Hindi | Vaelari |
 | Valkenico | Russian | Valken |
 | Vanarian | Romanian | Vanyr |

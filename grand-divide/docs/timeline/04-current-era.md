@@ -45,7 +45,7 @@ sidebar_position: 4
 ### Growing Unrest
 
 - Umbral Court black-market operations surge; high-ranking merchants, scholars, and diplomats begin disappearing under mysterious circumstances, affecting multiple nations' politics and trade.
-- Gravahlren settlements near Frosthelm report entire hunting and mining parties vanishing, sparking concern among Frosthelm and nearby Therian traders.
+- Gravahlren settlements near Frosthelm report entire hunting and mining parties vanishing, sparking concern among Frosthelm and nearby Therain traders.
 - Mysterious phenomena disrupt Skyserpent migrations across Aerion and Aerion-adjacent trade routes, impacting aerial commerce with Aetherflux and Aquaris.
 
 ### Mysterious Occurrences

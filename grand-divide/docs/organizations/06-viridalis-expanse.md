@@ -20,7 +20,7 @@ The Verdant Circle wields absolute authority within the deep forest. They determ
 
 An agricultural coordination body managing food production and exports across Aelaria.
 
-**League Steward:** Marcen Olivarre (Therian)
+**League Steward:** Marcen Olivarre (Therain)
 
 The League coordinates Viridalis's agricultural output, ensuring sustainable farming practices while supplying food to nations across the continent. Their influence extends far beyond the forest through trade agreements and harvest contracts.
 
