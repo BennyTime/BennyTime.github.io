@@ -19,7 +19,7 @@ Dravari culture prizes honor, discipline, and mastery over both body and environ
 **Languages**: You can speak, read, and write Common and Dravaric.
 
 ### Draconic Presence
-You can add your Constitution modifier to Intimidation and Persuasion ability checks.
+You can choose to use your Constitution modifier to Intimidation and Persuasion ability checks instead of Charisma.
 
 ### Draconic Ancestry
 Choose one damage type: acid, cold, fire, lightning, or poison. You have resistance to that damage type.

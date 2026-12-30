@@ -27,5 +27,5 @@ When you do a short rest you can regain extra heath equal to 1d12 + your constit
 ### Barkskin Resilience
 When you aren't wearing heavy armor, your AC is increased by 1. You have advantage on saving throws against being poisoned, paralyzed or to be put to sleep.
 
-### Rampant Growth
-As an action, you cause thick vines and living roots to erupt from the ground in up to 4 squares within 30 ft, making 10 ft tall walls. Each wall grants cover, has AC equal to 10 + proficiency bonus and have hitpoints equal to 2d6 + your proficiency. It's weak to fire and resistant against bludgeoning and piercing damage. The walls last for 1 minute or until destroyed. At level 5, 11 and 17, your wall gains an additional 2d6 hit points. Once you use this feature, you can't use it again until you finish a long rest.
+### Rampant Growth (5th level)
+Starting at 5th level of your character, as an action, you cause thick vines and living roots to erupt from the ground in up to 4 squares within 30 ft, making 10 ft tall walls. Each wall grants cover, has AC equal to 10 + proficiency bonus and have hitpoints equal to 1d6 * your proficiency bonus. It's weak to fire and resistant against bludgeoning and piercing damage. The walls last for 1 minute or until destroyed. Once you use this feature, you can't use it again until you finish a long rest.

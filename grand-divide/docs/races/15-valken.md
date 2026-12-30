@@ -19,7 +19,7 @@ Once regarded as tools and labor constructs, Valken now seek identity, autonomy,
 **Languages**: You can speak, read, and write Common and Valkenico.
 
 ### Construct Physiology
-You do not need to eat, drink, breathe, or sleep. Instead of sleeping, you enter an inactive state for 4 hours, during which you remain conscious but motionless. You have advantage on saving throws against being poisoned, and you are immune to disease.
+You do not need to eat, drink, breathe, or sleep. Instead of sleeping, you enter an inactive state for 4 hours, during which you remain conscious but motionless. You are immune to being poisoned, and you are immune to disease.
 
 ### Integrated Plating
 As a Valken, you cannot wear armor. Instead, when you create your character, you may choose a type of hull.
@@ -36,5 +36,5 @@ You may integrate armor to gain their magical effects. This would require 1 day 
 ### Arcane Incompatibility
 Your artificial body cannot properly channel magic. Whenever you cast a spell, you take psychic damage equal to the spell's level (minimum 1). This damage cannot be reduced or prevented in any way. You can still use magic items normally, even the abilities of them if they say so. You have advantage on saving throws against spells and gain resistance to psychic damage.
 
-### Overclock
-As a bonus action, you push your core beyond safe operating limits for 1 minute, increasing your speed by 10 ft. In addition, when you hit a creature with a weapon attack, you deal an additional 1d6 of that weapon's damage. You can Dash and Disengage as a bonus action. When Overclock ends, you immediately gain one level of exhaustion. Once you use this feature, you can't use it again until you finish a long rest.
+### Overclock (5th level)
+Starting at 5th level of your character, as a bonus action, you push your core beyond safe operating limits for 30 seconds, increasing your speed by 10 ft. In addition, when you hit a creature with a melee attack, you deal an additional 1d4 of that weapon's damage. You can Dash and Disengage as a bonus action. When Overclock ends, you immediately gain one level of exhaustion. Once you use this feature, you can't use it again until you finish a long rest.

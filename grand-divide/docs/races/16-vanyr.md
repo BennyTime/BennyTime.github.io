@@ -18,7 +18,7 @@ Vanyr society is structured around powerful houses, bloodlines, and intricate po
 **Speed**: 30 feet  
 **Languages**: You can speak, read, and write Common and Vanarian.
 
-### Noble Precision
+### Sanguine Precision
 Once per turn, when you hit a creature with an attack or spell, you may impose one of the following effects until the start of your next turn:
 
 - The target has disadvantage on opportunity attacks.
@@ -33,5 +33,5 @@ When you deal damage to a creature, you gain a Blood Focus (maximum 1). While yo
 ### Sunbound Curse
 You have a strong adversity against sunlight. While in direct sunlight, you have disadvantage on attacks, Strength, Dexterity and Constitution checks and saving throws. If you aren't being affected by Sunbound Curse, you instead gain magical Darkvision with a range of 60ft.
 
-### Blood Ascendance
-As a bonus action, you awaken your lineage. For 1 minute, your speed increases by 10 ft. Once per turn, whenever you deal damage, you regain 1d10 hit points (if it would overheal you in any way, you gain that many temporary hit points instead). In addition, you ignore the Sunbound Curse's negative effects, and you may convert your damage to necrotic damage. When Blood Ascendance ends, you gain 1 level of exhaustion. The healing this feature gives is increased by 1d10 at 5th level, 11th level and 17th level. Once you use this feature, you can't use it again until you finish a long rest.
+### Noble Ascendance (5th level)
+Starting at 5th level of your character, as a bonus action, you awaken to your lord's vampiric lineage. For 30 seconds, your speed increases by 10 ft. Once per turn, whenever you deal damage, you regain hitpoints equal to a number of d4s times your Proficiency bonus If this healing would restore you to more than your Hit Point maximum, you instead gain Temporary Hit Points equal to the excess. These Temporary Hit Points don't stack with any Temporary Hit Points you already have. In addition, you ignore the Sunbound Curse's negative effects, and you may convert your damage to necrotic damage. When Blood Ascendance ends, you gain 1 level of exhaustion. Once you use this feature, you can't use it again until you finish a long rest.

@@ -22,10 +22,10 @@ Gravahlren culture values endurance, strength of will, and communal bonds. They 
 When you take non-magical bludgeoning, piercing, or slashing damage, you can reduce the damage by your proficiency bonus.
 
 ### Titanic Frame
-You count as one size larger when determining your carrying capacity, the weight you can push, drag, or lift, and for the purposes of grappling and being grappled. You also have advantage on Strength checks made to shove, climb, or break objects. You have advantage on grappling.
+You count as one size larger when determining your carrying capacity, the weight you can push, drag, or lift, and for the purposes of grappling and being grappled. You also have advantage on Strength checks made to shove, climb, or break objects.
 
 ### Born from Ice
-You have resistance to cold damage, and you automatically succeed on saving throws against extreme cold environments. You ignore difficult terrain caused by ice, snow, or natural rocky terrain. In addition, you can hold your breath for up to 30 minutes, and you have advantage on Constitution saving throws made to resist exhaustion caused by environmental effects.
+You have resistance to cold damage, and you automatically succeed on saving throws against extreme cold environments. You ignore difficult terrain caused by ice or snow. In addition, you can hold your breath for up to 30 minutes, and you have advantage on Constitution saving throws made to resist exhaustion caused by environmental effects.
 
-### Mountain Breaker
-As an action you stomp the ground with your foot. Creatures within 10ft of you must make a Strength saving throw (DC = 8 + your Strength/Constitution modifier + your proficiency bonus) or take 2d10 bludgeoning damage and are knocked prone, taking only half that damage on a successful one. The damage this feature deals is increased by 1d10 at 5th level, 11th level and 17th level. Once you use this feature, you can't use it again until you finish a long rest.
+### Mountain Breaker (5th level)
+Starting at 5th level of your character, you can replace one of your attack actions with a powerful stomp on the ground. Creatures within 10ft of you must make a Strength saving throw (DC = 8 + your Strength/Constitution modifier + your proficiency bonus) or take 2d10 bludgeoning damage and are knocked prone, taking only half that damage on a successful one. Once you use this feature, you can't use it again until you finish a long rest.

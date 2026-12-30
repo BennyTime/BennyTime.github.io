@@ -22,14 +22,14 @@ Long associated with shadowed dealings, mercenary contracts, and high-risk negot
 You have Darkvision with range of 60 feet.
 
 ### Suit Mark
-At birth, every Erekar manifests a Suit Mark – a sigil that influences temperament, social role, and the way their innate powers express themselves.
+At birth, every Erekar manifests a Suit Mark - a sigil that influences temperament, social role, and the way their innate powers express themselves.
 
 - **Clubs** - You count as one size larger for carrying capacity, push/drag/lift, and grappling. Your reach is increased by 5 feet.
 - **Diamonds** - You gain proficiency in Investigation and one gaming set of your choice. You gain the ability to estimate the value of non-magical items.
 - **Hearts** - You gain proficiency in Persuasion or Insight. When a creature you can see fails a saving throw against being charmed or frightened by you or an ally within 30 feet, you gain temporary hit points equal to your Proficiency Bonus.
 - **Spades** - You can take the Hide or Disengage action as a bonus action a number of times equal to your Proficiency Bonus per short rest. You have advantage on Dexterity (Stealth) checks made in dim light or darkness.
 
-### Contract-Bound Mind
+### Darkened Mind
 You have advantage on saving throws against being charmed or magically compelled to act against your will. You gain proficiency in one mental (Intelligence, Wisdom or Charisma) saving throw of your choice.
 
 ### Luck of the Draw (5th level)

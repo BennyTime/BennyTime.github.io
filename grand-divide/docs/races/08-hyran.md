@@ -27,5 +27,5 @@ You gain proficiency in one skill and one tool of your choice.
 ### Grit
 Once per long rest, when you would be reduced below 0 hit points, you instead drop to 1 hit point.
 
-### Extra Effort
-When you fail an attack roll, saving throw, or ability check, you can reroll the die and take the new result. In addition, you gain 1d6 + your proficiency modifier temporary health and your speed increases by 10 ft until the end of your turn. The healing this feature gives is increased by 1d6 at 5th level, 11th level and 17th level. Once you use this feature, you can't use it again until you finish a long rest.
+### Extra Effort (5th level)
+Starting at 5th level of your character, you may push yourself a bit further than others when doing something. You may add a 1d6 to any attack roll, saving throw or ability check. You can do so after rolling the d20, but before the outcome is determined. You can use this feature a number of times equal to your Proficiency bonus, and can't use it again until you finish a long rest.

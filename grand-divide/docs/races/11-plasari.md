@@ -25,7 +25,7 @@ You can alter your skin tone, facial structure, hair, and minor physical feature
 You can squeeze through a space as narrow as 1 inch wide without squeezing penalties, provided you are wearing and carrying nothing, and you have advantage on checks and saving throws against being grappled or restrained. You also do not need to eat or breathe, though you can mimic those functions.
 
 ### Reform
-Whenever you take bludgeoning, piercing or slashing damage from a weapon and you don't drop to 0 hit points, you can use your reaction to regain hit points equal to 1d4 + your proficiency bonus, up to the amount of damage taken.
+Whenever you take bludgeoning, piercing or slashing damage and you don't drop below 0 hit points, you can use your reaction to regain hit points equal to 1d4 + your proficiency bonus, up to the amount of damage taken.
 
 ### Perfect Imitation
 As an action, you can fully reshape your body to perfectly imitate another Medium or Small humanoid you have seen, including voice, coloration, scent and physical mannerisms. Your equipment does not change. A creature can attempt an Investigation check against your Deception to see through the disguise after interacting with you for at least 1 minute. You may maintain this form for 1 hour or until you end it as a bonus action. You may use this feature a number of times equal to half of your proficiency modifier (rounded down) and regain all usages on a long rest.
