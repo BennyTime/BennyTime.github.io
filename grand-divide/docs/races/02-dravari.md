@@ -24,8 +24,8 @@ You can add your Constitution modifier to Intimidation and Persuasion ability ch
 ### Draconic Ancestry
 Choose one damage type: acid, cold, fire, lightning, or poison. You have resistance to that damage type.
 
-### Elemental Strike
-Once per turn, when you hit with a weapon attack or a cantrip, you can deal additional 1d6 damage of your chosen ancestry type.
+### Scaled Hide
+While not wearing armor, your AC is equal to 13 + your Dexterity Modifier. You can still use a shield.
 
-### Elemental Burst
-As an action, you exhale a 15-foot cone or 30-foot line of energy matching your ancestry. Creatures hit make a Dexterity saving throw (DC = 8 + proficiency bonus + Constitution modifier), taking 2d8 damage and being pushed 10 ft on a failed save or half that damage on a successful one. The damage this feature deals increases by 1d8 at 5th level, 11th level and 17th level. Once you use this feature, you can't use it again until you finish a long rest.
+### Bloodline Awakening (5th level)
+Starting at 5th level of your character, as a bonus action, you can temporarily unleash the powers of your dormant draconic lineage. For 1-minute, you manifest ethereal wings of the color of your Draconic Ancestry, gaining flight speed equal to your speed. When you deal damage to an enemy, you may choose to change the damage type of that attack to your Draconic Ancestry's element. Once you use this feature, you can't use it again until you finish a long rest.

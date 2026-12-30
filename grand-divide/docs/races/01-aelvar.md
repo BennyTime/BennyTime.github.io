@@ -22,10 +22,10 @@ Aelvar society values reflection, balance, and the careful stewardship of life a
 Opportunity attacks against you have disadvantage.
 
 ### Soulward Claim
-You have advantage on saving throws against being frightened or charmed.
+You have advantage on saving throws against being frightened or charmed. You are considered invisible to magical detection abilities.
 
 ### Trace of the Veil
-You can see openings within the veil of souls. If you are close to one of these rifts, you can open a portal to the Spirit Realm. In addition, you can sense the presence of undead, spirits, or lingering magical auras within 30 feet (no precise location). You gain proficiency in Insight or Religion.
+You can see openings within the veil of souls. If you are close to one of these rifts, you can open a portal to the Spirit Realm. In addition, you can sense the presence of undead, spirits, or lingering magical auras within 30 feet (no precise location). You gain proficiency in either Insight or Religion.
 
-### Echo Step
-As a bonus action, you can shift partially into the Spirit Veil, teleporting up to 30 feet to an unoccupied space you can see without provoking opportunity attacks. You leave behind a faint echo of yourself that lingers for 3 rounds. As a bonus action on your next turns, you can return to that echo's location, ending the ability. You can only do so if there isn't anything obstructing the echo. Once you use this feature, you can't use it again until you finish a long rest.
+### Echo Step (5th level)
+Starting at 5th level of your character, as a bonus action, you can shift partially into the Spirit Veil, teleporting up to 30 feet to an unoccupied space you can see without provoking opportunity attacks. You leave behind a faint echo of yourself that lingers for 5 rounds. As a bonus action on your next turns, you can return to that echo's location, ending the ability. You can only do so if there isn't anything obstructing the echo. Once you use this feature, you can't use it again until you finish a short rest.

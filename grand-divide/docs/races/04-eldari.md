@@ -27,5 +27,5 @@ You can move through spaces occupied by creatures larger than you.
 ### Umbral Veil
 You gain a +1 bonus to AC against spell attacks. You gain an extra +1 against spell saving throws.
 
-### Shadow Distortion
-As a bonus action, you destabilize the shadow surrounding your body, warping perception and light for 1 minute. You become lightly obscured to other creatures. Whenever a creature misses you with an attack or you succeed on a Dexterity saving throw, you may immediately move up to 10 feet without provoking opportunity attacks. Once per turn, when you hit a creature with an attack or spell, you may impose disadvantage on the next attack roll that creature makes before the start of your next turn. Once you use this feature, you can't use it again until you finish a long rest.
+### Shadow Distortion (5th level)
+Starting at 5th level of your character, as a reaction, you destabilize the shadow surrounding your body, creating a defensive veil. When a creature is attacking you, you may have that creature get a -5 to their attack. You may use this feature a number of times equal to your proficiency modifier, and you can't use it again until you finish a long rest.
