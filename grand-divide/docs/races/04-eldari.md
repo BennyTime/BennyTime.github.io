@@ -25,7 +25,7 @@ You gain proficiency with one tinker's tool of your choice. When you are analyzi
 You can move through spaces occupied by creatures larger than you.
 
 ### Umbral Veil
-You gain a +1 bonus to AC against spell attacks. You gain an extra +1 against spell saving throws.
+You gain a +1 bonus to AC against spell attacks. You gain an extra +1 on spell saving throws.
 
 ### Shadow Distortion (5th level)
 Starting at 5th level of your character, as a reaction, you destabilize the shadow surrounding your body, creating a defensive veil. When a creature is attacking you, you may have that creature get a -5 to their attack. You may use this feature a number of times equal to your proficiency modifier, and you can't use it again until you finish a long rest.
