@@ -30,14 +30,14 @@ At birth, every Erekar manifests a Suit Mark – a sigil that influences tempera
 - **Spades** - You can take the Hide or Disengage action as a bonus action a number of times equal to your Proficiency Bonus per short rest. You have advantage on Dexterity (Stealth) checks made in dim light or darkness.
 
 ### Contract-Bound Mind
-You have advantage on saving throws against being charmed or magically compelled to act against your will. You gain proficiency in one mental saving throw of your choice.
+You have advantage on saving throws against being charmed or magically compelled to act against your will. You gain proficiency in one mental (Intelligence, Wisdom or Charisma) saving throw of your choice.
 
-### Luck of the Draw
-As a bonus action, you manifest a spectral deck of four sigils and draw fate into your body. Roll a d4 to determine the effect:
+### Luck of the Draw (5th level)
+Starting at 5th level of your character, as a bonus action, you manifest a spectral deck of four sigils and draw fate into your body. Roll a d4 to determine the effect:
 
-1. **Club** – For 1 minute, your next weapon attack deals an extra 2d6 damage and pushes the target 10 feet.
-2. **Diamond** – You gain advantage on all attacks, saving throws and ability checks until the start of your next turn.
-3. **Heart** - One creature you can see within 30 feet must succeed on a Wisdom saving throw (DC = 8 + PB + your chosen mental modifier) or be charmed by you.
-4. **Spade** – You can teleport up to 30 ft to a space you can see. Gain advantage on your next attack roll.
+1. **Club** – For 1 minute, your weapon attacks deal an extra 1d6 damage. Once per turn, when you hit a creature, you may push it up 10 feet.
+2. **Diamond** – Until the start of your next turn, you may reroll any damage dice you roll.
+3. **Heart** - One creature you can see within 30 feet must succeed on a Wisdom saving throw (DC = 8 + PB + your chosen mental modifier) or be charmed by you. The effect ends early if you or your allies damage the creature.
+4. **Spade** – You teleport up to 60 feet to an unoccupied space you can see. Until the end of your next turn, you become invisible and can move without provoking opportunity attacks. You are revealed if you make any action.
 
-The damage for the club's sigil is increased by 1d6 at 5th level, 11th level and 17th level. Once you use this feature, you can't use it again until you finish a long rest.
+Once you use this feature, you can't use it again until you finish a long rest.
