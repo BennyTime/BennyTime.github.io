@@ -11,16 +11,16 @@ The shadow nation ruled by five great noble houses, each controlling different a
 The true power of the Umbra Court lies in its noble houses, each controlling a different aspect of shadow society:
 
 ### House Noctavera
-**Specialty:** Illusions and shadow communication  
+**Specialty:** Illusions and shadow communication
 **Matron:** Velisse Noctavera (Vanyr)
 
 Masters of deception and covert messaging, House Noctavera controls the Court's intelligence networks and diplomatic illusions. Their agents move unseen through Aelaria's courts, gathering secrets and spreading carefully crafted misinformation.
 
-### House Draegoth
+### House Drevaux
 **Specialty:** Warfare and enforcement  
-**Warlord:** Kaerix Draegoth (Erekar)
+**Warlord:** Calix Drevaux (Erekar)
 
-The military might of the Umbra Court, House Draegoth commands shadow-trained warriors and enforces the Court's will. Their soldiers strike from darkness, leaving no witnesses and few survivors.
+The military might of the Umbra Court, House Drevaux commands shadow-trained warriors and enforces the Court's will. Their soldiers strike from darkness, leaving no witnesses and few survivors.
 
 ### House Valcienne
 **Specialty:** Clandestine trade and luxury  

@@ -41,6 +41,7 @@ Because the ground below is deadly, Aerion sees itself as the last refuge of the
 - **Horizon Gate** – A monumental arch revealing the rare stable descent path to the desert when the winds align.
 - **Cloudrift Hollows** – Caverns suspended in air, filled with wind crystals and ancient skyborne ruins.
 - **The Sunscorch Expanse (Below)** – The desert sea beneath the islands, filled with mirages, fallen ruins, and storm-beasts.
+- **Azalia (Below)** - The only remaining settlement within the Sunscorch Expanse. An enormous bazaar-like city that houses a small but resilient amount of the population from Aerion
 
 ## Capital - Aerion Prime
 
@@ -55,13 +56,7 @@ Aerion Prime gently rotates on the sky currents, giving its streets and gardens 
 | Race | Percentage | Notes |
 |------|------------|-------|
 | Dravari | 70% | Dominant race; natural skyborn culture, aeromancers and riders |
-| Therion | 10% | Agile scouts and hunters adapted to cliff terrain |
+| Therain | 10% | Agile scouts and hunters adapted to cliff terrain |
 | Vaelari | 8% | Maintain wind-balance, scholars of the Shard |
 | Hyran | 7% | Diplomats, engineers, and skyship pilots |
 | Others | 5% | Travelers, scholars, and sky-pilgrims |
-
-## Key Organizations
-
-- **Windbound Concord**: The governing council of Aerion's floating islands. High Windcaller: Aera Sahir (Dravari)
-- **Skyward Riders**: Elite aerial patrols escorting airships and hunting sky-beasts. Wing Captain: Thalos Zephyrin (Dravari)
-- **Windspire Academy Orders**: Schools dedicated to aeromancy, sky combat, and bonded mount training. Grand Instructor: Vaelis Aerun (Dravari)

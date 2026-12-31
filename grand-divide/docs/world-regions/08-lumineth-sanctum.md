@@ -64,9 +64,3 @@ Templars patrol in mirrored armor, choirs sing hymns at every hour, and pilgrims
 | Hyran | 70% | Priests, scholars, administrators, theologians |
 | Halvyr | 20% | High-ranking templars, priests, relic guards |
 | Others | 10% | Pilgrims, diplomats, political envoys |
-
-## Key Organizations
-
-- **Church of the Eternal Radiance**: The theocratic authority governing the Sanctum. High Luminary: Pontifex Aurellius (Halvyr)
-- **Seraphic Inquisition**: Investigators of heresy, corruption, and forbidden practices. Inquisitor Prime: Seris Luxar (Hyran)
-- **Auric Forge Conclave**: Smith-priests responsible for forging Luxmetal relics and arms. Forge-Saint: Matraeus Goldhan (Hyran)

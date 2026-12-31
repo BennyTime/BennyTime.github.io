@@ -11,7 +11,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'The Grand Divide',
-  tagline: 'A D&D Adventure in the World of Vaeloran',
+  tagline: 'A D&D Adventure in the World of Aelaria',
   favicon: 'img/grand_divide.svg',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future

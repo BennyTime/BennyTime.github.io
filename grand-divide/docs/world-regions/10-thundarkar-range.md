@@ -41,9 +41,9 @@ Their religion centers on **Stonefather Grondyr**, the first shaper, who taught 
 ## Important Landmarks
 
 - **Gronndel Cradle** – The impossible cavern where the Earth Shard rests, its ceiling held aloft by a single seamless pillar of unknown make.
-- **Echoing Deep** – A runic labyrinth whose walls resonate with harmony when walked in certain patterns.
+- **Echoing Deep** – A vast network of interconnected caverns beneath the Thundarkar Range.
 - **The Tectonic Lake** – A lake made from the impact of a meteor from long ago.
-- **Pillars of Orun** – Natural stone columns reshaped into towering sanctuaries and homes, stretching miles into the air.
+- **Pillars of Orun** – Natural stone columns reshaped into towering sanctuaries and homes, stretching into the air.
 
 ## Capital - Stoneheart Hold
 
@@ -62,9 +62,3 @@ At the center of all things rests the **Grand Litharium**, a vast circular hall 
 | Vaelari | 10% | Earth-Shard attuned geomancers, guardians of leystone flow |
 | Gravahlren | 10% | Hardy mountain clans skilled in endurance and labor |
 | Others | 5% | Adventurers, traders, or travelers drawn by the mountains |
-
-## Key Organizations
-
-- **Stonewright Conclave**: Master architects responsible for Aelaria's most enduring structures. Conclave Voice: Bromdir Steinruf (Durakken)
-- **Deep Delvers Union**: Explorers of ancient ruins, caverns, and buried megastructures. Union Foreman: Kelda Riftbreaker (Gravalhren)
-- **Litharium Oathbound**: Spiritual and legal keepers of stone-carved oaths. Oathwarden: Thrain Felsberg (Durakken)

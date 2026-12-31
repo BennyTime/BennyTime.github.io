@@ -36,6 +36,6 @@ Facts that most educated people across Aelaria would know:
 ## Current Events
 
 - Cross-continental trade has stabilized through treaties and adventurer protection.
-- Disappearances of important figures have been reported across multiple nations.
+- Unexplained infrastructure failures have affected bridges, aqueducts, airship routes, and communication networks across multiple nations.
 - Ancient ruins and Shard-imbued relics are spontaneously activating in various regions.
 - Temporal disturbances occasionally occur despite the Absolute Temporal Prohibition.

@@ -23,7 +23,7 @@ The following laws and customs govern life across Aelaria:
 ## Cultural Expectations
 
 - **In Kaen no Kuni**, honor and fire rites dictate interactions. Insulting a clan or refusing a duel can have severe consequences.
-- **In Umbral Court**, subtlety and diplomacy are key. Aggressive behavior may result in assassination attempts or blackmail.
+- **In Umbra Court**, subtlety and diplomacy are key. Aggressive behavior may result in assassination attempts or blackmail.
 - **In Eldwyn Vale**, decorum is expected. Shouting or breaking decorum in the Hall of Accord can void treaties or start political disputes.
 - **In Aerion**, respecting the Sky Mother and the rituals of the Windspire Academy is essential. Even small disrespect can lead to ostracization.
 - **In Lumineth Sanctum**, doctrinal dissent is not tolerated. The Church of the Eternal Radiance maintains absolute authority over matters of faith and law.

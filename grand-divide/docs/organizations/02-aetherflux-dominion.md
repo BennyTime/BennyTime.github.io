@@ -10,7 +10,7 @@ The technological and arcane powerhouse of Aelaria, governed by guild councils a
 
 The largest merchant and logistics guild in Aetherflux, specializing in aethertech, constructs, and lightning-powered infrastructure. They control major export routes and storm-safe transport systems.
 
-**Director:** Veyron Kalixis (Eldari)
+**Director:** Veiron Calero (Eldari)
 
 The Consortium dominates Aetherflux's economy, managing everything from lightning-powered rail systems to construct manufacturing. Their influence extends beyond the Dominion through trade agreements and technological exports.
 

@@ -17,7 +17,7 @@ Nyssara governs endings without cruelty or mercy. Death, closure, and completion
 Veridan presides over rebirth, restoration, and the turning of cycles. Where something has ended, he ensures something new may rise — not the same, but renewed. His patience made divine.
 
 ## Kaelor, the Full Measure
-**God of Abundance – Therian**
+**God of Abundance – Therain**
 
 Kaelor embodies surplus, plenty, and thriving life. He does not create growth, but rewards harmony and balance with overflowing bounty. To take more than one's share is to fall from his favor.
 

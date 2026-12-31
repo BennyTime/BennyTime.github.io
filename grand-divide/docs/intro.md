@@ -8,17 +8,17 @@ Welcome to **The Grand Divide**, a D&D adventure set in the rich and diverse wor
 
 ## About This World
 
-The world of Aelaria is a realm shaped by powerful Elemental Shards, ancient conflicts, and the resilience of its many peoples. From the floating islands of Aerion Skydrift to the depths of Aquaris, from the eternal darkness of the Umbra Court to the radiant splendor of Lumineth Sanctum, each nation bears the marks of history and the influence of elemental forces.
+Aelaria is a realm conaining two continents of nations shaped by Elemental Shards, ancient conflicts, and the resilience of its peoples. The floating islands of Aerion Skydrift, the oceanic empire of Aquaris, the eternal darkness of the Umbra Court, and the radiant theocracy of Lumineth Sanctum are only a few of the places whose histories continue to influence the present.
 
 ## Current Year: 1109
 
-The current era is one of fragile peace, renewed divine presence, and mounting tensions. The gods have returned to walk among mortals, ancient prohibitions guard against temporal catastrophe, and mysterious disappearances plague the powerful. Adventurers find themselves at the crossroads of destiny in a world where the past refuses to remain buried.
+The current era is a calm before the next crisis. The gods remain present, but increasingly distant. The Absolute Temporal Prohibition has kept time magic contained for generations, while ancient relics awaken, infrastructure fails without explanation, and restricted knowledge becomes harder to control. Peace holds, but it is increasingly uncertain.
 
 ## What You'll Find Here
 
 This documentation contains everything you need to explore Aelaria:
 
-- **Timeline**: A comprehensive history from the end of the Shard War to the present day
+- **Timeline**: A history from the end of the Shard War to the current year
 - **World Regions**: Detailed descriptions of every major nation and territory
 - **Races**: Fifteen unique homebrew races native to Aelaria
 - **Gods & Religion**: The pantheon of creators and divinities
@@ -46,5 +46,3 @@ Each Shard has shaped its homeland, granting unique powers and challenges to tho
 ## Begin Your Journey
 
 Use the sidebar to navigate through this compendium. Whether you're a player seeking to understand your character's homeland, a dungeon master building adventures, or simply exploring the lore of Aelaria, all the knowledge you need awaits.
-
-*The world turns. The Shards pulse. Your story begins.*

@@ -42,9 +42,3 @@ A gleaming city of steel and crystal, Arcopolis stands as the embodiment of prog
 | Vaelari | 7% | Drawn to the Lightning Shard's resonance |
 | Plasari | 5% | Secret researchers, shapeshifters in industry |
 | Others | 5% | Includes Sylvari, Korveth, Nerai, and Durakken migrants |
-
-## Key Organizations
-
-- **Dynamo Consortium**: The largest merchant and logistics guild, specializing in aethertech and storm-safe transport. Director: Veyron Kalixis (Eldari)
-- **Guild-Council of Sparks**: The ruling body formed from leaders of major guilds and research circles. Prime Spark: Nyxa Volaris (Eldari)
-- **Aetherflux Academy Circles**: Internal factions divided by ideology: pure arcane theory, pure scientific method, or hybrid disciplines. High Chancellor: Dr. Selior Thanesci (Eldari)

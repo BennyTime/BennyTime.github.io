@@ -20,20 +20,12 @@ The Plains thrive on coexistence. Scholars, artisans, and dreamers from every na
 
 ## Important Landmarks
 
-- **Eldwyn Vale**: The capital of peace and cooperation; a city without walls or kings.
 - **Hall of Accord**: Circular council chamber where all nations meet as equals.
-- **Scholar's Promenade**: A sprawling quarter of libraries and academies open to all.
-- **Remnant Gardens**: Memorial park blending soil from every nation — a symbol of shared sacrifice.
+- **Scholar's Promenade**: A sprawling quarter of libraries and academies, open to all.
+- **Remnant Gardens**: Memorial park blending soil and flowers from every nation. Alongside these stands a large stone plaque with names of influential people who have died for peace.
 - **Adventurers' Plaza**: Central hub for quests, contracts, and exploration; where most journeys begin.
-- **Concord Bridge**: A monument spanning the river where the armistice was signed that leads to Eldwyn Vale
+- **Concord Bridges**: A pair briges spanning through the ocean that leads to Eldwyn Vale, connecting both continents.
 
 ## Capital – Eldwyn Vale
 
 A marvel of diplomacy and design, Eldwyn Vale stands where armies once clashed — now rebuilt as a city without walls. The architecture blends every culture in harmony: marble spires from Luminara beside glass towers from Aetherflux, stone courtyards grown over with Sylvari vines. Airships drift lazily overhead, ferrying scholars and merchants from across the world. In its heart lies the Crystal Plaza, a vast circular square engraved with the symbols of all shards — save one empty space, left for peace itself.
-
-## Key Organizations
-
-- **Hall of Accord Council**: A permanent diplomatic assembly where every recognized nation holds a seat. Speaker: Eldren Maelorin (Hyran)
-- **Wardens of Concord**: Neutral peacekeepers tasked with enforcing the Treaty of Unity within the Concordant Plains. High Warden: Ser Caldeir Vaelis (Aelvar)
-- **Adventurers' Compact**: An organization that regulates adventuring through licenses, contracts, and dispute mediation. Compact Marshal: Ressa Thornpaw (Therain)
-- **Scholar's Promenade Circles**: Loose associations of scholars, arcanists, philosophers, and inventors. First Convener: Professor Ilwen Sa'ar (Plasari)

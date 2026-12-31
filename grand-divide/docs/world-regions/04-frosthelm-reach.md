@@ -26,14 +26,13 @@ Religious and spiritual life emphasizes harmony with the ice and forest spirits,
 ## Important Landmarks
 
 - **Glacier Spire**: Towering frozen pinnacle, site of the Ice Shard and pilgrimage for warriors and scholars.
-- **Frosthelm Keep**: Central fortress-city blending stone, ice, and timber; heart of governance and defense.
 - **Northern Hall**: Gathering hall for clans and councils, decorated with intricate carvings of heroes and spirits.
-- **Shimmering Glades**: Frost-covered forests sacred to local spirits; hunting and ritual site.
-- **Winter Market of Zimograd**: Seasonal trading hub where clans gather, reminiscent of Russian snowy bazaars.
+- **Shimmering Glades**: Frost-covered forests sacred to local spirits that doubles as a divider between the ice and the sand; hunting and ritual site.
+- **Winter Market of Zimograd**: Seasonal trading hub where clans gather, reminiscent of sovietic snowy bazaars.
 
-## Capital – Frosthelm Keep
+## Capital – Fenrim
 
-Perched on a high plateau and encircled by mountains and frozen rivers, Frosthelm Keep is built to withstand both blizzards and sieges. Its towers rise like icy spires, adorned with carved wood and painted domes. Heated halls allow craftsmen, warriors, and scholars to gather safely, while snow-laden streets connect marketplaces, guild halls, and temples. The city embodies Frosthelm's dual spirit: resilience and community.
+Perched on a high plateau and encircled by mountains and frozen rivers, Fenrim is built to withstand both blizzards and sieges. Its towers rise like icy spires, adorned with carved wood and painted domes. Heated halls allow craftsmen, warriors, and scholars to gather safely, while snow-laden streets connect marketplaces, guild halls, and temples. The city embodies Frosthelm's dual spirit: resilience and community.
 
 ## Racial Composition
 
@@ -41,13 +40,7 @@ Perched on a high plateau and encircled by mountains and frozen rivers, Frosthel
 |------|------------|-------|
 | Gravahlren | 50% | Hardy mountain folk, expert in ice and forest survival |
 | Dravari | 15% | Adapted to freezing climates, skilled in endurance and tactical combat |
-| Therion | 10% | Hunters and trackers, skilled in taiga and mountain terrain |
+| Therain | 10% | Hunters and trackers, skilled in taiga and mountain terrain |
 | Vaelari | 10% | Guardians of the Ice Shard, controlling its power carefully |
 | Plasari | 5% | Rare, hidden travelers using shapeshifting to survive and gather information |
 | Others | 10% | Traders, adventurers, or outsiders drawn by the mountains' resources |
-
-## Key Organizations
-
-- **Northern Clans Assembly**: A council of elders representing Frosthelm's major clans. Speaker: Ylva Ísdrótt (Gravahlren)
-- **White Fang Lodges**: Hunter lodges specializing in dangerous beasts, spirits, and extreme environments. Packmaster: Rurik Snjófang (Gravahlren)
-- **Winterbound Wardens**: Guardians of Frosthelm's borders, mountain passes, and Ice Shard disturbances. Warden-Captain: Svala Korgrym (Dravari)

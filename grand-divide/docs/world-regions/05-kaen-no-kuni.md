@@ -23,10 +23,10 @@ The **Way of Contained Flame** is the nation's philosophical foundation, emphasi
 
 ## Important Landmarks
 
-- **Korveth-Kami**: The capital fortress-city, perched atop volcanic cliffs.
-- **Temple of Ember**: Shrine to the Fire Shard, where rituals of renewal and honor are held.
+- **Temple of Ember**: A dedicated training ground for the practicioners of the Way of the Contained Flame.
 - **The Obsidian Way**: Volcanic trade routes linking cities and clans, lined with guardian statues.
-- **Ashen Gardens**: Serene bamboo gardens offering refuge and contemplation amidst the volcanic terrain.
+- **Mt. Pyre**: A towering volcano that houses the Fire Crystal and stands as a symbol of Kaen no Kuni's heritage.
+- **Ashen Gardens**: Serene bamboo gardens located near Mt. Pyre offering refuge and contemplation amidst the volcanic terrain.
 
 ## Capital – Korveth-Kami
 
@@ -41,9 +41,3 @@ Korveth-Kami is a marvel of disciplined architecture: layered fortresses, wooden
 | Hyran | 10% | Traders, artisans, and occasional diplomats |
 | Vaelari | 5% | Keepers of the shard, ensuring its power is properly channeled |
 | Others | 5% | Adventurers, outsiders, or displaced refugees |
-
-## Key Organizations
-
-- **Ember Clans**: A coalition of Korveth-led warrior clans bound by honor codes and fire rites. High Clanlord: Katsuro Enjin (Korveth)
-- **Obsidian Artisans**: Master smiths responsible for forging shard-adjacent weapons and armor. Forge Master: Emira Ashkar (Dravari)
-- **Temple of Ember Orders**: Monastic orders overseeing the spiritual and ritual aspects of the Fire Shard. Flame Abbot: Ryoshin Kagen (Korveth)

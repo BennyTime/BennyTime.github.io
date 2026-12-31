@@ -28,8 +28,8 @@ The Artisans create some of the finest weapons in Aelaria, including firearms an
 
 ## Temple of Ember Orders
 
-Monastic orders overseeing the spiritual and ritual aspects of the Fire Shard.
+Monastic orders dedicated to preserving and teaching the Way of the Contained Flame.
 
 **Flame Abbot:** Ryoshin Kagen (Korveth)
 
-The Temple maintains the spiritual connection between Kaen no Kuni and the Fire Shard, conducting rituals, training fire monks, and interpreting the will of flame. They also mediate disputes involving sacred oaths and honor codes.
+The Temple trains fire monks in discipline, martial techniques, and the controlled use of flame, teaching that true mastery comes from restraint rather than destruction.

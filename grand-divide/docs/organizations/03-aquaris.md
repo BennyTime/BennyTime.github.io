@@ -2,7 +2,7 @@
 sidebar_position: 3
 ---
 
-# Aquaris, the Tideborn Empire
+# Aquaris
 
 The oceanic empire guided by tides, currents, and ancient maritime traditions.
 

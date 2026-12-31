@@ -20,7 +20,7 @@ The Conclave designs fortresses, bridges, and monuments that stand for centuries
 
 Explorers of ancient ruins, caverns, and buried megastructures. Recover lost stonecraft techniques and forgotten designs.
 
-**Union Foreman:** Kelda Riftbreaker (Gravahlren)
+**Union Foreman:** Kelda Hrafndal (Gravahlren)
 
 The Delvers venture into Aelaria's deepest places, uncovering pre-Shard War ruins and lost technologies. Their discoveries often reshape understanding of ancient history—and occasionally unleash dangers best left buried.
 

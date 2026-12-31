@@ -24,7 +24,7 @@ Essential information for those traveling across Aelaria.
 
 - Magical anomalies are common near Shards; elemental surges may occur randomly.
 - Necromantic and soul-related magics are dangerous and socially unacceptable; even possessing unbound talismans may bring suspicion.
-- Monster knowledge is invaluable: even minor threats like shadow wolves in Umbral Court or sand wyrms in the Sunscorch Expanse can kill unprepared adventurers.
+- Monster knowledge is invaluable: even minor threats like shadow wolves in Umbra Court or sand wyrms in the Sunscorch Expanse can kill unprepared adventurers.
 - Prepare for environmental extremes: eternal night in Umbra Court, scorching desert heat in Sunscorch Expanse, freezing cold in Frosthelm.
 
 ## Lodging & Provisions
@@ -53,7 +53,7 @@ Essential information for those traveling across Aelaria.
 ### Kaen no Kuni
 Honor and fire rites dictate interactions. Never insult a clan or refuse a formal duel.
 
-### Umbral Court
+### Umbra Court
 Subtlety and diplomacy are essential. Direct aggression invites retaliation.
 
 ### Eldwyn Vale

@@ -53,11 +53,6 @@ Aelvar are peaceful, but not helpless. Their warriors — the **Soulbound Sentin
 
 During the Shard War, the Spirit Realm experienced a catastrophic overflow known as **The Sundering**. Too many souls died too quickly, and the natural cycle of death and rebirth couldn't process them all. Many souls became trapped, unable to pass on.
 
-This event created:
-- Ghostly manifestations across Aelaria
-- Lingering echoes of unresolved deaths
-- Irregular soul currents that persist even today
-
 The return of the gods, particularly Nyssara (Goddess of Finality), has largely stabilized the realm, but remnants of The Sundering still occasionally surface.
 
 ## Access to the Spirit Realm
@@ -65,7 +60,7 @@ The return of the gods, particularly Nyssara (Goddess of Finality), has largely 
 - **Aelvar** can enter and exit freely through natural rifts in the veil
 - **Death** naturally brings all souls to the Spirit Realm
 - **Powerful magic** can create temporary passages, though this is dangerous
-- **Divine intervention** from Nyssara or other death-associated deities
+- **Divine intervention** from Nyssara or other death-associated beings
 - **Near-death experiences** sometimes grant brief glimpses
 
 :::warning

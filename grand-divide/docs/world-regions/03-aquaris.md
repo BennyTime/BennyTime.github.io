@@ -2,7 +2,7 @@
 sidebar_position: 3
 ---
 
-# Aquaris, the Rideborn Empire
+# Aquaris
 
 **Elemental Shard**: Water Shard  
 **Real-World Parallel**: Ancient China and the Tang Dynasty — a civilization of grace, balance, and hidden depths
@@ -25,7 +25,7 @@ This pursuit shapes all of Aquaria's culture: art mirrors the ebb and flow of wa
 
 - **Abyssal Palace**: The seat of the Tidecourt and resting place of the Water Shard, carved from transparent crystal beneath the ocean floor.
 - **Pearlspire**: A coastal citadel bridging land and sea, where trade with surface nations flows through its vast tidal gates.
-- **Whispering Depths**: A labyrinth of glowing trenches said to hold echoes of ancient sea spirits.
+- **Whispering Depths**: A dangerous whirlpool that leads to an ancient civilization underwater. These lands are considered to be of Aquaris, but even them refuse to go down to these depths.
 - **Moonmirror Port**: A surface harbor where the reflection of the full moon is used in ritual divination.
 - **The Depthless Sanctum**: A forbidden abyss said to be home to the Nerathi — the enlightened souls who transcended mortality.
 
@@ -42,9 +42,3 @@ Hidden beneath the tranquil surface of the Sapphire Expanse, Namaris is a breath
 | Sylvari | 10% | Tenders of coral gardens and sacred groves |
 | Vaelari | 8% | Rare but respected, maintain the Shard's balance |
 | Others | 7% | Traders, sailors, and scholars from abroad |
-
-## Key Organizations
-
-- **Tidecourt**: The spiritual and political authority governing Aquaris. Tide Regent: Lunara Shenhai (Nerai)
-- **Pearl Navigators**: Elite navigators responsible for charting surface and abyssal routes. Navigator Prime: Kaelis Yunwei (Nerai)
-- **Abyssal Archivists**: Keepers of ancient songs, records, and prophecies. High Archivist: Thesryn Haizhen (Nerai)
