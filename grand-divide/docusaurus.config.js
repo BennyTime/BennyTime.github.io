@@ -117,7 +117,7 @@ const config = {
               },
               {
                 label: 'Timeline',
-                to: '/docs/timeline/early-eras',
+                to: '/docs/timeline/end-of-the-shard-war',
               },
               {
                 label: 'World Regions',
