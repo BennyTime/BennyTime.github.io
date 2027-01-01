@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # The Grand Divide
 
-Welcome to **The Grand Divide**, a D&D adventure set in the rich and diverse world of Aelaria.
+Welcome to **The Grand Divide**, a D&D adventure set in the world of Aelaria.
 
 ## About This World
 
@@ -27,22 +27,5 @@ This documentation contains everything you need to explore Aelaria:
 - **Items & Equipment**: New weapons, including firearms and unique armaments
 - **Languages & Realms**: Communication systems and planar cosmology
 
-## The Elemental Shards
-
-At the heart of Aelaria's power and conflict lie the Elemental Shards:
-
-- **Lightning Shard** - Aetherflux Dominion
-- **Water Shard** - Aquaris, the Rideborn Empire
-- **Ice Shard** - Frosthelm Reach
-- **Fire Shard** - Kaen no Kuni
-- **Nature Shard** - Viridalis Expanse
-- **Shadow Shard** - The Umbra Court
-- **Light Shard** - Lumineth Sanctum
-- **Air Shard** - Aerion Skydrift
-- **Earth Shard** - Thundarkar Range
-
-Each Shard has shaped its homeland, granting unique powers and challenges to those who dwell nearby.
-
-## Begin Your Journey
 
 Use the sidebar to navigate through this compendium. Whether you're a player seeking to understand your character's homeland, a dungeon master building adventures, or simply exploring the lore of Aelaria, all the knowledge you need awaits.

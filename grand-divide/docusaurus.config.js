@@ -138,7 +138,7 @@ const config = {
               },
               {
                 label: 'General Knowledge',
-                to: '/docs/knowledge/laws-and-rules',
+                to: '/docs/knowledge/player-knowledge',
               },
               {
                 label: 'Organizations & Guilds',
